@@ -2,7 +2,7 @@
 
 # Hi, I'm Diana
 
-I lead a data analytics team in Yerevan, Armenia. I connect AI to business data, build pipelines and dashboards, and review code.
+I lead a data analytics team in Yerevan, Armenia. I connect AI to business data, build pipelines and dashboards.
 
 **[See my website with live demos](https://dianaalexanyan.github.io/)**
 
