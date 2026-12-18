@@ -1,14 +1,4 @@
-<picture><img src="images/name.png" width="100%" align="middle" alt="Diana Alexanyan"></picture>
-
-<br>
-
-**role** &nbsp; Data analytics team lead in Yerevan, Armenia
-
-**work** &nbsp; Dashboards, both my own and in Power BI, and AI connected to business data
-
-**interest** &nbsp; Machine learning
-
-**website** &nbsp; [See my live demos](https://dianaalexanyan.github.io/)
+<a href="https://dianaalexanyan.github.io/"><picture><source media="(max-width: 600px)" srcset="images/header-small.png"><img src="images/header.png" width="100%" alt="Diana Alexanyan. Role: data analytics team lead in Yerevan, Armenia. Work: dashboards, both my own and in Power BI, and AI connected to business data. Interest: machine learning. Languages: English, Russian and Armenian. Website: see my live demos"></picture></a>
 
 <br>
 
@@ -18,7 +8,7 @@
 
 I build interactive Power BI reports, such as one that joins ads and shop data and replaced manual reporting. I also made one dashboard style for the whole company.
 
-<a href="https://dianaalexanyan.github.io/"><picture><img src="images/chart-power-bi.png" width="94%" align="middle" alt="Sales by campaign: $160,710 from July to September"></picture></a>
+<a href="https://dianaalexanyan.github.io/#power-bi"><picture><img src="images/chart-power-bi.png" width="94%" align="middle" alt="Sales by campaign: $160,710 from July to September"></picture></a>
 
 Filter by month:
 
@@ -46,7 +36,7 @@ Filter by month:
 
 </details>
 
-[Try a small example](https://dianaalexanyan.github.io/)
+[Try a small example](https://dianaalexanyan.github.io/#power-bi)
 
 <br>
 </details>
@@ -78,19 +68,6 @@ Every supplier order, its stage, and what is late.
 </details>
 
 <details>
-<summary><picture><img src="images/row-stock-planner.png" width="94%" align="middle" alt="Stock planner"></picture></summary>
-<br>
-
-What to reorder, and which ads cost more than they earn.
-
-<a href="https://dianaalexanyan.github.io/demo/stock-planner.html"><picture><img src="images/chart-stock-planner.png" width="94%" align="middle" alt="A list of products with a decision for each"></picture></a>
-
-[Try it](https://dianaalexanyan.github.io/demo/stock-planner.html)
-
-<br>
-</details>
-
-<details>
 <summary><picture><img src="images/row-store-assistant.png" width="94%" align="middle" alt="Store assistant MCP"></picture></summary>
 <br>
 
@@ -107,7 +84,7 @@ Lets Claude answer questions about a store's data. It can only read.
 <summary><picture><img src="images/row-review-assistant.png" width="94%" align="middle" alt="Review assistant"></picture></summary>
 <br>
 
-Claude drafts replies to customer reviews. Risky ones wait for a person.
+Claude drafts replies to reviews. Risky ones wait for a person.
 
 <a href="https://github.com/dianaalexanyan/review-assistant"><picture><img src="images/chart-review-assistant.png" width="94%" align="middle" alt="16 of 24 replies wait for a person"></picture></a>
 
@@ -129,6 +106,46 @@ The code ran, but the answer was wrong. Seven findings, the fixes and tests.
 <br>
 </details>
 
+<details>
+<summary><picture><img src="images/row-ads-manager.png" width="94%" align="middle" alt="Ads manager MCP"></picture></summary>
 <br>
 
-I speak English, Russian and Armenian. All data in these projects is invented.
+Claude suggests budget changes. Nothing changes until a person approves.
+
+<a href="https://dianaalexanyan.github.io/#ads-manager"><picture><img src="images/chart-ads-manager.png" width="94%" align="middle" alt="Claude suggests pausing a campaign that lost $395"></picture></a>
+
+[Try it on my website](https://dianaalexanyan.github.io/#ads-manager) &nbsp; Code coming soon
+
+<br>
+</details>
+
+<details>
+<summary><picture><img src="images/row-inbox.png" width="94%" align="middle" alt="Inbox MCP"></picture></summary>
+<br>
+
+Finds unanswered emails and puts the urgent ones first. It can read, not send.
+
+<a href="https://dianaalexanyan.github.io/#inbox"><picture><img src="images/chart-inbox.png" width="94%" align="middle" alt="Five customers wait for a reply, two of them urgent"></picture></a>
+
+[Try it on my website](https://dianaalexanyan.github.io/#inbox) &nbsp; Code coming soon
+
+<br>
+</details>
+
+<details>
+<summary><picture><img src="images/row-hub.png" width="94%" align="middle" alt="Business hub"></picture></summary>
+<br>
+
+Sales, ads, stock and suppliers on one page, with the problems first.
+
+<a href="https://dianaalexanyan.github.io/#hub"><picture><img src="images/chart-hub.png" width="94%" align="middle" alt="Eight problems in one list"></picture></a>
+
+[Try it on my website](https://dianaalexanyan.github.io/#hub) &nbsp; Code coming soon
+
+<br>
+</details>
+
+<br>
+
+More: [stock and profit planner](https://dianaalexanyan.github.io/demo/stock-planner.html) and [show manager](https://github.com/dianaalexanyan/show-manager).<br>
+All data in these projects is invented.
