@@ -145,7 +145,46 @@ Sales, ads, stock and suppliers on one page, with the problems first.
 <br>
 </details>
 
+<details>
+<summary><picture><img src="images/row-air-letters.png" width="94%" align="middle" alt="Armenian air writing"></picture></summary>
+<br>
+
+Write Armenian letters in the air with one finger, as if on foggy glass. A small neural network, trained in PyTorch, reads them in the browser.
+
+<a href="https://dianaalexanyan.github.io/aybuben/"><picture><img src="images/chart-air-letters.png" width="94%" align="middle" alt="93.2% of letters from unseen fonts read on the first guess, 99.3% in the first three. Tested on generated letters"></picture></a>
+
+[Try it](https://dianaalexanyan.github.io/aybuben/) &nbsp; [See the code](https://github.com/dianaalexanyan/aybuben)
+
+<br>
+</details>
+
+<details>
+<summary><picture><img src="images/row-predictable.png" width="94%" align="middle" alt="Rock paper scissors AI"></picture></summary>
+<br>
+
+Play with your real hand. The machine starts out knowing nothing, learns your habits and guesses your next move.
+
+<a href="https://dianaalexanyan.github.io/predictable/"><picture><img src="images/chart-predictable.png" width="94%" align="middle" alt="Moves guessed for simulated players: 33% for a random one, 79% for one who plays in a loop"></picture></a>
+
+[Play it](https://dianaalexanyan.github.io/predictable/) &nbsp; [See the code](https://github.com/dianaalexanyan/predictable)
+
+<br>
+</details>
+
+<details>
+<summary><picture><img src="images/row-finger-geometry.png" width="94%" align="middle" alt="Finger geometry"></picture></summary>
+<br>
+
+Make a triangle or a heart with your fingers, and the camera measures and names it.
+
+<a href="https://dianaalexanyan.github.io/matnachap/"><picture><img src="images/chart-finger-geometry.png" width="94%" align="middle" alt="Eight figures: triangle, rectangle, heart, square, rhombus, circle, pentagon and decagon"></picture></a>
+
+[Try it](https://dianaalexanyan.github.io/matnachap/) &nbsp; [See the code](https://github.com/dianaalexanyan/matnachap)
+
+<br>
+</details>
+
 <br>
 
 More: [stock and profit planner](https://dianaalexanyan.github.io/demo/stock-planner.html) and [show manager](https://github.com/dianaalexanyan/show-manager).<br>
-All data in these projects is invented.
+All business data in these projects is invented.
